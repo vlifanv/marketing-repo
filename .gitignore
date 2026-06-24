@@ -1,0 +1,29 @@
+# 系统文件
+Thumbs.db
+.DS_Store
+*.swp
+*.swo
+
+# 密钥和配置（如有）
+.env
+*.token
+*.key
+
+# 临时文件
+*.tmp
+*.bak
+
+# 大文件和二进制（不跟踪原始图片，用索引代替）
+*.psd
+*.ai
+*.zip
+*.rar
+*.exe
+assets/*.jpg
+assets/*.png
+
+# Claude Code 工作目录
+.claude/worktrees/
+
+# 工作流输出缓存
+*.log
